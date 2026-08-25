@@ -9,8 +9,11 @@ const {test, expect} = require('@playwright/test');
   //})
 
 //
-test ("Simple Test Click", async({page}) => {
+ test ("Simple Test Click", async({page}) => {
+     test.setTimeout(60000);
     await page.goto("https://the-internet.herokuapp.com/");
-    await page.pause(2000);
+   
     await page.locator("text=Add/Remove Elements").click();
+    await page.locator("text=Add Element").click()
 })
+
