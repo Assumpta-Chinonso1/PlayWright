@@ -12,8 +12,14 @@ const {test, expect} = require('@playwright/test');
  test ("Simple Test Click", async({page}) => {
      test.setTimeout(60000);
     await page.goto("https://the-internet.herokuapp.com/");
+
+    const element = page.locator("text=Add/Remove Elements");
+    const addElement = page.locator("text=Add Element");
+    await element.click();
+    await addElement.click()
    
-    await page.locator("text=Add/Remove Elements").click();
-    await page.locator("text=Add Element").click()
+   // await page.click("text=Add/Remove Elements")
+   
+    //await page.click("text=Add Element")
 })
 
