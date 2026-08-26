@@ -11,7 +11,7 @@ test.describe("Examples", () => {
         await page.locator("#userName").type("Test User")
        
         await page.locator('[placeholder="name@example.com"]').type("testemail@test.com")
-        await page.pause()
+       
         await page.locator("#currentAddress").type("This is the curren")
        
         await page.locator("#permanentAddress").type("This is the permanent address")
