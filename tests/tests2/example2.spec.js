@@ -17,6 +17,6 @@ test.describe("Examples", () => {
         await page.locator("#permanentAddress").type("This is the permanent address")
        
         await page.locator( 'button:has-text("Submit")').click()
-         await page.pause()
+         await page.pause();
     })
 })
